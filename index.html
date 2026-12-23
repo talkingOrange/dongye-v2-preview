@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#FBF6F1">
+<meta name="description" content="동예번쩍 2.0 임시 체험판 — 저장은 이 기기에만, 실제 앱과 데이터는 분리돼 있어요.">
+<title>동예번쩍 2.0 체험판</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%92%97%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gowun+Dodum&family=Jua&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app" id="app">
+  <main class="screen" id="screen-home"></main>
+  <main class="screen" id="screen-plan"></main>
+  <main class="screen" id="screen-money"></main>
+  <main class="screen village" id="screen-village"></main>
+
+  <nav class="tabbar" role="tablist" aria-label="하단 탭">
+    <button type="button" data-act="tab" data-tab="home" role="tab" aria-selected="true">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.2 11.3 12 3.6l8.8 7.7V20a1.4 1.4 0 0 1-1.4 1.4H4.6A1.4 1.4 0 0 1 3.2 20Z" fill="currentColor" opacity=".18"/><path d="M3.2 11.3 12 3.6l8.8 7.7V20a1.4 1.4 0 0 1-1.4 1.4H4.6A1.4 1.4 0 0 1 3.2 20Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M12 17.3c-2.9-2-4.2-3.2-4.2-4.8 0-1.15.9-1.95 1.95-1.95.9 0 1.6.5 2.25 1.4.65-.9 1.35-1.4 2.25-1.4 1.05 0 1.95.8 1.95 1.95 0 1.6-1.3 2.8-4.2 4.8Z" fill="currentColor"/></svg>
+      <span>홈</span>
+    </button>
+    <button type="button" data-act="tab" data-tab="plan" role="tab" aria-selected="false">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.2" y="5" width="17.6" height="16" rx="3.4" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3.2 9.6h17.6M8 3.2v3.6M16 3.2v3.6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><path d="m13.2 17.4 4.1-4.1 1.6 1.6-4.1 4.1-2.2.6Z" fill="currentColor" opacity=".55"/></svg>
+      <span>플랜</span>
+    </button>
+    <button type="button" data-act="tab" data-tab="money" role="tab" aria-selected="false">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.8" y="5.2" width="18.4" height="14" rx="3.4" fill="currentColor" opacity=".18"/><rect x="2.8" y="5.2" width="18.4" height="14" rx="3.4" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M14.6 10.2h6.6v4h-6.6a2 2 0 0 1 0-4Z" fill="#FFFDF9" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><circle cx="15.8" cy="12.2" r="1" fill="currentColor"/></svg>
+      <span>머니</span>
+    </button>
+    <button type="button" data-act="tab" data-tab="village" role="tab" aria-selected="false">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2.6 12.4 7.6 7l5 5.4V20h-10Z" fill="currentColor" opacity=".16"/><path d="M2.6 12.4 7.6 7l5 5.4V20h-10Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M11.6 20v-6.6L16.4 9l5 4.4V20Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M17 6.6c-1.5-1-2.1-1.7-2.1-2.4 0-.55.42-.95.95-.95.42 0 .78.24 1.1.68.32-.44.68-.68 1.1-.68.53 0 .95.4.95.95 0 .7-.6 1.4-2 2.4Z" fill="currentColor"/></svg>
+      <span>마을</span>
+    </button>
+  </nav>
+</div>
+
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<script src="app.js"></script>
+</body>
+</html>
